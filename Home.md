@@ -12,7 +12,7 @@
 * 메뉴 판매 시, 레시피에 명시된 정량을 기준으로 재료 소비량을 자동 계산하여,
 남은 재고를 실시간으로 업데이트하고 효율적으로 관리할 수 있는 시스템이 필요해 자동화된 재고 관리 시스템을 구축하였습니다. 
 
-### 핵심심 기능
+### 핵심 기능
 
 <details>
   <summary>📦 <strong>1. 재고 자동 관리</strong></summary>
@@ -41,5 +41,42 @@
 
 </details>
 
+### 기본 기능
+<details>
+  <summary>📦 <strong>재고 표준 정보 </strong></summary>
+관리할 재고의 표준정보를 등록하는 기능을 제공합니다.
 
+![image04](https://github.com/user-attachments/assets/3a6c12ae-77fd-4ce7-8f7d-9c4109993341)
+
+</details>
+
+<details>
+  <summary>📦 <strong> 실재고 입고 </strong></summary>
+
+등록된 표준정보를 활용해 입고 수량, 입고 가격만 입력하면 해당 재고가 등록하는 기능 제공합니다.
+
+![image05](https://github.com/user-attachments/assets/6175ce5a-b77b-48c2-9818-f31d8056d10e)
+
+
+</details>
+
+<details>
+  <summary>📦 <strong> 메뉴 관리 </strong></summary>
+
+사용자의 가게에서 제공하는 메뉴를 등록할 수 있는 기능을 제공합니다.
+
+![image06](https://github.com/user-attachments/assets/ffa98b10-1448-4497-95d0-289ab1b86b4a)
+
+
+</details>
+
+<details>
+  <summary>📦 <strong> 옵션 관리 </strong></summary>
+
+옵션에 대한 이름, 재고 소요량, 가격을 지정하여 관리하는 기능을 제공합니다.
+
+![image07](https://github.com/user-attachments/assets/5f1ed271-ed8c-4b2b-a770-71cf9c135a42)
+
+
+</details>
 
