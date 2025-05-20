@@ -13,12 +13,14 @@
 남은 재고를 실시간으로 업데이트하고 효율적으로 관리할 수 있는 시스템이 필요해 자동화된 재고 관리 시스템을 구축하였습니다. 
 
 ### 주요기능
-* 1.재고 자동 관리
+<details>
+  <summary>📦 
+* 1.재고 자동 관리 </summary>
 주문 시 자동으로 재고 사용량을 계산 및 차감하는 기능을 제공합니다.
 
 ![image01](https://github.com/user-attachments/assets/03f84fc8-7930-48b5-8bca-824e8bf8eb6a)
 
-##
+</details>
 <details>
   <summary>📦 2. 매장간 거래</summary>
 
