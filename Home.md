@@ -80,3 +80,24 @@
 
 </details>
 
+### 디렉터리 구조
+└─src
+    ├─api API 호출 관련 디렉토리
+    ├─assets
+    │  ├─fonts
+    │  └─image
+    ├─components 페이지공통으로 사용하는 디렉토리
+    │  ├─account_management 로그인 관련 디렉토리
+    │  ├─alerts 삭제, 성공 모달창 관련 디렉토리
+    │  ├─common 헤더 관련 디렉토리
+    │  ├─inventory_management 재고관리 관련 디렉토리
+    │  ├─market_management 장터 관련 디렉토리
+    │  ├─menu_management 메뉴 관련 최상위 디렉토리
+    │  │  ├─category 카테고리 관련 디렉토리
+    │  │  ├─menu 메뉴 관련 디렉토리
+    │  │  └─option 옵션 관련 디렉토리
+    │  ├─pos_management 포스기 관련 디렉토리
+    │  └─sales_management 판매페이지 관련 디렉토리
+    ├─plugins 플러그인 관리하는 디렉토리
+    ├─router 페이지 라우팅 관리하는 디렉토리
+    └─stores Pinia/Vuex 등 상태관리하는 스토어 디렉토리
