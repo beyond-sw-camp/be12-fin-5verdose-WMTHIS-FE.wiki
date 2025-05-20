@@ -19,7 +19,7 @@
 ![image01](https://github.com/user-attachments/assets/03f84fc8-7930-48b5-8bca-824e8bf8eb6a)
 
 <details>
-  <summary>📦 2. 매장간 거래</summary>
+  <summary>##📦 2. 매장간 거래</summary>
 
   ![image02](https://github.com/user-attachments/assets/5a00d42f-6677-4c04-92b1-f553519efb1b)
 
