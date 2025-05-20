@@ -28,7 +28,7 @@ https://www.wmthis.n-e.kr/account/login
 
 단순히 재고를 관리하는 데 그치지 않고, 남는 재고를 다른 매장에 판매할 수 있는 ‘거래 기능’을 제공합니다.
 
-![image02](https://github.com/user-attachments/assets/5a00d42f-6677-4c04-92b1-f553519efb1b)
+
 
 </details>
 
