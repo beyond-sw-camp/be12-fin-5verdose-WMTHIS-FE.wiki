@@ -55,8 +55,7 @@ https://www.wmthis.n-e.kr/account/login
 
 등록된 표준정보를 활용해 입고 수량, 입고 가격만 입력하면 해당 재고가 등록하는 기능 제공합니다.
 
-![image12](https://github.com/user-attachments/assets/72ff1f5d-75eb-49fe-b5ce-3875c3f26392)
-
+![제목을-입력해주세요_ (11)](https://github.com/user-attachments/assets/dc1545a8-7a1f-412e-b6c9-c450a4ba5252)
 
 </details>
 
