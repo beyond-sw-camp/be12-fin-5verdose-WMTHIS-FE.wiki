@@ -2,7 +2,7 @@
 
 
 ## WMTHIS 사이트 바로가기
-https://www.wmthis.n-e.kr/account/login
+https://www.wmthis.n-e.kr
 
 ## WMTHIS서비스 소개
 
@@ -37,7 +37,8 @@ https://www.wmthis.n-e.kr/account/login
 
 기간 및 일자별 매출 현황, 메뉴별 판매 데이터 분석, 재고 관점에서 다층적 분석을 제공합니다.
 
-![image15](https://github.com/user-attachments/assets/641caf51-52bc-4f05-bb06-2673ae57b74b)
+![2025_05_19_16_05_17_197-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/92d80f87-29a5-4618-9de1-d9b2cdadb1f7)
+
 
 </details>
 
