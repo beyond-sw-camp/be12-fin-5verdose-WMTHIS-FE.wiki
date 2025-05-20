@@ -19,7 +19,7 @@ https://www.wmthis.n-e.kr/account/login
 
 주문 시 자동으로 재고 사용량을 계산 및 차감하는 기능을 제공합니다.
 
-![image01](https://github.com/user-attachments/assets/03f84fc8-7930-48b5-8bca-824e8bf8eb6a)
+![image14](https://github.com/user-attachments/assets/ac803e85-d403-40fd-af80-62030fbdf4a2)
 
 </details>
 
@@ -37,7 +37,7 @@ https://www.wmthis.n-e.kr/account/login
 
 기간 및 일자별 매출 현황, 메뉴별 판매 데이터 분석, 재고 관점에서 다층적 분석을 제공합니다.
 
-![image03](https://github.com/user-attachments/assets/b868c4b2-073c-463f-ae67-7c43db204eef)
+![image15](https://github.com/user-attachments/assets/641caf51-52bc-4f05-bb06-2673ae57b74b)
 
 </details>
 
@@ -46,7 +46,7 @@ https://www.wmthis.n-e.kr/account/login
   <summary>📦 <strong>재고 표준 정보 </strong></summary>
 관리할 재고의 표준정보를 등록하는 기능을 제공합니다.
 
-![image04](https://github.com/user-attachments/assets/3a6c12ae-77fd-4ce7-8f7d-9c4109993341)
+![image13](https://github.com/user-attachments/assets/a345d1d3-c951-45f1-8f46-91e124e7f311)
 
 </details>
 
@@ -55,7 +55,7 @@ https://www.wmthis.n-e.kr/account/login
 
 등록된 표준정보를 활용해 입고 수량, 입고 가격만 입력하면 해당 재고가 등록하는 기능 제공합니다.
 
-![image05](https://github.com/user-attachments/assets/6175ce5a-b77b-48c2-9818-f31d8056d10e)
+![image12](https://github.com/user-attachments/assets/72ff1f5d-75eb-49fe-b5ce-3875c3f26392)
 
 
 </details>
@@ -65,7 +65,7 @@ https://www.wmthis.n-e.kr/account/login
 
 사용자의 가게에서 제공하는 메뉴를 등록할 수 있는 기능을 제공합니다.
 
-![image06](https://github.com/user-attachments/assets/ffa98b10-1448-4497-95d0-289ab1b86b4a)
+![image11](https://github.com/user-attachments/assets/3be8e29e-e3bb-4df5-a6ae-9ddc020d9448)
 
 
 </details>
@@ -75,7 +75,7 @@ https://www.wmthis.n-e.kr/account/login
 
 옵션에 대한 이름, 재고 소요량, 가격을 지정하여 관리하는 기능을 제공합니다.
 
-![image07](https://github.com/user-attachments/assets/5f1ed271-ed8c-4b2b-a770-71cf9c135a42)
+![image10](https://github.com/user-attachments/assets/fd37e455-61f7-4241-9eaf-76249df1f5b1)
 
 
 </details>
