@@ -19,12 +19,13 @@
 ![image01](https://github.com/user-attachments/assets/03f84fc8-7930-48b5-8bca-824e8bf8eb6a)
 
 <details>
- <summary>
-* 2.매장간 거래</summary>
- ![image02](https://github.com/user-attachments/assets/5a00d42f-6677-4c04-92b1-f553519efb1b)
+  <summary>📦 2. 매장간 거래</summary>
 
-단순히 재고를 관리하는 데 그치지 않고, 남는 재고를 다른 매장에 판매할 수 있는 ‘거래 기능’을 제공합니다.
+  ![image02](https://github.com/user-attachments/assets/5a00d42f-6677-4c04-92b1-f553519efb1b)
+
+  단순히 재고를 관리하는 데 그치지 않고, 남는 재고를 다른 매장에 판매할 수 있는 ‘거래 기능’을 제공합니다.
 </details>
+
 * 3.매장 현황 분석
 
 ![image03](https://github.com/user-attachments/assets/b868c4b2-073c-463f-ae67-7c43db204eef)
