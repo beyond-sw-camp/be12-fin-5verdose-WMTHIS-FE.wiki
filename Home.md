@@ -12,28 +12,34 @@
 * 메뉴 판매 시, 레시피에 명시된 정량을 기준으로 재료 소비량을 자동 계산하여,
 남은 재고를 실시간으로 업데이트하고 효율적으로 관리할 수 있는 시스템이 필요해 자동화된 재고 관리 시스템을 구축하였습니다. 
 
-### 주요기능
+### 주요 기능
+
 <details>
-  <summary>📦 
- 1.재고 자동 관리 </summary>
+  <summary>📦 <strong>1. 재고 자동 관리</strong></summary>
+
 주문 시 자동으로 재고 사용량을 계산 및 차감하는 기능을 제공합니다.
 
 ![image01](https://github.com/user-attachments/assets/03f84fc8-7930-48b5-8bca-824e8bf8eb6a)
 
 </details>
+
 <details>
-  <summary>📦 2. 매장간 거래</summary>
+  <summary>📦 <strong>2. 매장간 거래</strong></summary>
 
-  ![image02](https://github.com/user-attachments/assets/5a00d42f-6677-4c04-92b1-f553519efb1b)
+단순히 재고를 관리하는 데 그치지 않고, 남는 재고를 다른 매장에 판매할 수 있는 ‘거래 기능’을 제공합니다.
 
-  단순히 재고를 관리하는 데 그치지 않고, 남는 재고를 다른 매장에 판매할 수 있는 ‘거래 기능’을 제공합니다.
+![image02](https://github.com/user-attachments/assets/5a00d42f-6677-4c04-92b1-f553519efb1b)
+
 </details>
+
 <details>
-  <summary>📦 3.매장 현황 분석 </summary>
+  <summary>📦 <strong>3. 매장 현황 분석</strong></summary>
+
+기간 및 일자별 매출 현황, 메뉴별 판매 데이터 분석, 재고 관점에서 다층적 분석을 제공합니다.
 
 ![image03](https://github.com/user-attachments/assets/b868c4b2-073c-463f-ae67-7c43db204eef)
 
-기간 및 일자별 매출 현황, 메뉴별 판매 데이터 분석, 재고 관점에서 다층적 분석을 제공합니다.
 </details>
+
 
 
