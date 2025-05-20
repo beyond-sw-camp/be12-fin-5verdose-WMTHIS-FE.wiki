@@ -19,7 +19,7 @@ https://www.wmthis.n-e.kr/account/login
 
 주문 시 자동으로 재고 사용량을 계산 및 차감하는 기능을 제공합니다.
 
-![image14](https://github.com/user-attachments/assets/ac803e85-d403-40fd-af80-62030fbdf4a2)
+![gif14](https://github.com/user-attachments/assets/ac803e85-d403-40fd-af80-62030fbdf4a2)
 
 </details>
 
