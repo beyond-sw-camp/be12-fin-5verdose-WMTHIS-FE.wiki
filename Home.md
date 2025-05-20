@@ -46,7 +46,7 @@ https://www.wmthis.n-e.kr/account/login
   <summary>📦 <strong>재고 표준 정보 </strong></summary>
 관리할 재고의 표준정보를 등록하는 기능을 제공합니다.
 
-![image13](https://github.com/user-attachments/assets/a345d1d3-c951-45f1-8f46-91e124e7f311)
+![제목을-입력해주세요_ (8)](https://github.com/user-attachments/assets/a36306a4-ed1f-4ebc-873b-9681419767f3)
 
 </details>
 
