@@ -1,1 +1,0 @@
-# BATCH와 CRONJOB
